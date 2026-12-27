@@ -15,3 +15,6 @@ yarn-error.log
 # Ignore Dockerfile and .dockerignore themselves (optional)
 Dockerfile
 .dockerignore
+
+.angular
+dist
